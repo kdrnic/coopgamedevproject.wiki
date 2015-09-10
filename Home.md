@@ -26,3 +26,4 @@ The code will be GPL licensed.
 ### Game design
 It will be a top-down game, with a possible focus on discovery/exploration, since one of our goals is to feature lots of content (an easily approachable contribution by a new participant would be to code a new enemy or item). I'd like to have local coop, but, this means that we cannot use the mouse for input. Save states, as ReactorScram pointed out, are difficult to keep working since the game will not be terribly stable, therefore we must consider some simpler sort of persistence than a full serialization of the game world. I think procedural generation of areas can be encouraged. RPG elements and crafting are more topical suggestions that were popular.
 Overall this must be discussed collectively in greater detail.
+With the [results of the second survey](https://docs.google.com/spreadsheets/d/1yA-o72M3bOl35cUgQQAwr2Z1budG0j-2pD59yJCKksE/edit#gid=873458765), it now emerges that our game will be Zeldaish.
